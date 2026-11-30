@@ -89,9 +89,6 @@ Used business assumptions to drive financial projections, including:
 - Understanding debt schedules and interest calculations.
 - Understanding the impact of business assumptions on financial performance.
 
-## Project Files
-
-- `3 Financial statement model.xlsx` – Complete integrated financial model.
 
 ## Conclusion
 
